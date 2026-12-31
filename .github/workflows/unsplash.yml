@@ -1,0 +1,27 @@
+# Finds Unsplash photo options for blog posts.
+# Push a request to an "unsplash/..." branch as unsplash/request.json; the
+# results are committed to that same branch. Nothing here touches main.
+name: Unsplash photo search
+on:
+  push:
+    branches: ['unsplash/**']
+    paths: ['unsplash/request.json']
+permissions:
+  contents: write
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Query Unsplash
+        env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+        run: python3 .github/scripts/unsplash.py
+      - name: Save results to this branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add unsplash/results.json
+          git diff --cached --quiet || git commit -m "Unsplash results"
+          git push
