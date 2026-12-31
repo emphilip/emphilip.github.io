@@ -4,6 +4,7 @@ title: Doing the math on the next house
 description: We kept looking at bigger houses and asking what we could borrow. The better question was how to pay for most of the next one in cash.
 date: 2026-12-30 12:00:00 -0500
 author: edward
+image: 'https://images.unsplash.com/photo-1739761445204-fa7c0d501e92?ixid=M3wxMTgxMTIwfDB8MXxhbGx8fHx8fHx8fHwxNzk4NjkyNjc2fA&ixlib=rb-4.1.0&auto=format&fit=max&q=80&w=1600'
 categories: [Investing]
 tags: [investing]
 tags_color: '#618770'
@@ -31,3 +32,5 @@ We may still look at bigger houses, because it's a hard habit to break. But I wa
 Next time, I'll look at the Canadian accounts that can help you get there.
 
 *These are my personal views, shared for education. They are not financial advice, and they don't represent my employer. Please speak with a qualified advisor before acting on any of this.*
+
+*Photo by [Jason Ng](https://unsplash.com/@json_pix?utm_source=emphilip_blog&utm_medium=referral) on [Unsplash](https://unsplash.com/?utm_source=emphilip_blog&utm_medium=referral).*
